@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primario: #6ec1e4;
+    --color-secundario: #8b5e3c;
+
+    --color-fondo: #fdfaf6;
+    --color-fondo-alt: #e3f6fd;
+
+    --color-texto: #333;
+    --color-blanco: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--color-fondo);
+    ;
+    color: var(--color-texto);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--color-primario);
+}
+
+.navbar h2 {
+    color: var(--color-blanco);
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--color-blanco);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--color-secundario);
+}
+
+.logo {
+    font-size: 20px;
+    color: var(--color-primario);
+
+}
+
+.heroSection{
+    min-height: 60vh;
+    background: var(--color-fondo-alt);
+    font-family: sans-serif;
+    color: var(--color-secundario);
+}
+.herocontent{
+    padding-block: 64px;
+    padding-inline: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.usuario{
+    width: 340px;
+    justify-content: center;
+    
+
+}
+.img{
+font-size: 30px;
+line-height: 2px;
+margin: 96px;
+
+}
+.usuariocontenido{
+max-width: 560px;
+align-items: center;
+padding-inline: 8px;
+margin-left: 40px;
+}
+
+.usuarioport{
+    font-size: 20px;
+    margin-bottom: 8px;
+    width: 150px;
+    display: flex;
+    justify-content: start;
+
+}
+.usuariop{
+    font-size: 20px;
+    margin-bottom: 8px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    padding-left: 10px;
+    border-radius: 15px;
+}
+.usuarioh1{
+font-size: 48px;
+
+margin-bottom: 8px;
+color: var(--color-secundario);
+}
+.usuarioh2{
+font-size: 36px;
+
+padding-top: 8px;
+margin-bottom: 20px;
+color:var(--color-secundario) ;
+}
+
+
+.habilidades {
+    padding: 50px;
+    background-color: var(--color-fondo);
+    text-align: center;
+}
+.habilidades h2 {
+    color: var(--color-secundario);
+}
+
+.habilidades ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+
+.habilidades li {
+    background-color: var(--color-blanco);
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 20px;
+    border: 2px solid var(--color-primario);
+    display: inline-block;
+}
+
+
+
+.experiencia {
+    padding: 50px;
+    background-color: var(--color-fondo-alt);
+    text-align: center;
+
+}
+.experiencia h2 {
+    color: var(--color-secundario);
+    margin-bottom: 15px;
+}
+.time-line-item {
+    border-left: 5px solid var(--color-secundario);
+    padding: 15px;
+    margin-top: 20px;
+    background-color: var(--color-blanco);
+    border-radius: 10px;
+}
+
+.proyectos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color:var(--color-fondo-alt);
+    flex-wrap: wrap;
+}
+
+.proyecto {
+    background-color:var(--color-fondo);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    width: 280px;
+}
+
+.proyecto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.proyecto:hover {
+    transform: scale(1.05);
+}
+
+.contacto {
+    padding: 50px;
+    text-align: center;
+}
+.contacto h2{
+    color: var(--color-secundario);
+}
+
+.social-links a {
+    font-size: 25px;
+    color: var(--color-primario);
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--color-secundario);
+}
+
+.footer {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 20px;
+}
